@@ -1,0 +1,26 @@
+## Objetivos:
+* Aplicar los conocimientos sobre funciones de orden superior.
+* Enviar una función como parámetro.
+## Descripción:
+Uno de los métodos de integración numérica se denomina como Simpson 1/3. Ese
+método estable lo siguiente:
+
+![image](https://github.com/Diego-hub-it/DepositorioEjemplo/assets/116037421/1134750c-b862-4123-bf48-c3b8995d552c)
+
+En donde:
+
+![image](https://github.com/Diego-hub-it/DepositorioEjemplo/assets/116037421/69b178bf-e2f0-4b95-84c8-035d44114b38)
+corresponde a: 
+![image](https://github.com/Diego-hub-it/DepositorioEjemplo/assets/116037421/a327abca-841f-429e-94e6-7a752cecd53f)
+
+Un ejemplo de aproximación es el siguiente:
+
+![image](https://github.com/Diego-hub-it/DepositorioEjemplo/assets/116037421/d6325445-ab76-4c67-b0ec-2cece9606374)
+
+Utilizando los conceptos expuestos anteriormente debe:
+1. Crear una función con nombre (integracion) que use el método de Simpson para
+calcular el valor aproximado de cualquier función f(x). Se recomienda analizar lo
+siguiente:
+1. El tipo de dato que devolverá la función integración
+2. ¿Cuáles son los parámetros que recibe la función?
+
