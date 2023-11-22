@@ -18,9 +18,19 @@ Un ejemplo de aproximación es el siguiente:
 ![image](https://github.com/Diego-hub-it/DepositorioEjemplo/assets/116037421/d6325445-ab76-4c67-b0ec-2cece9606374)
 
 Utilizando los conceptos expuestos anteriormente debe:
-1. Crear una función con nombre (integracion) que use el método de Simpson para
+1. Crear una función con nombre (integración) que use el método de Simpson para
 calcular el valor aproximado de cualquier función f(x). Se recomienda analizar lo
 siguiente:
 1. El tipo de dato que devolverá la función integración
+
+El tipo de dato que devolverá será un Double
+
 2. ¿Cuáles son los parámetros que recibe la función?
+
+La función integracion tomara cuatro parámetros:
+
+* f: Una función que recibe un número real (Double) como entrada y devuelve otro número real (Double). Esta función representa la función f(x) que deseas integrar.
+* a: El límite inferior del intervalo de integración.
+* b: El límite superior del intervalo de integración.
+* n: El número de subdivisiones a utilizar en el método de Simpson. Debe ser un número par para este método.
 
