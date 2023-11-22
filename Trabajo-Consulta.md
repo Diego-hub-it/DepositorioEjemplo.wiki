@@ -74,7 +74,7 @@ absoluto de la resta entre el valor esperado y el valor obtenido, así:
 
 Para calcular el error, debes elaborar una función que haga el cálculo respectivo.
 
-![image](https://github.com/Diego-hub-it/DepositorioEjemplo/assets/116037421/6914da2e-52c8-410d-94d1-0068ea6240f7)
+![image](https://github.com/Diego-hub-it/DepositorioEjemplo/assets/116037421/73adffae-2989-418d-b11e-87f8aafa8c16)
 
 Para calcular mas exactamente el resultado de la integral utilice el método del trapecio que da como resultado el error de la integral numero 1 el siguiente valor:
 
