@@ -78,4 +78,4 @@ Para calcular el error, debes elaborar una función que haga el cálculo respect
 
 Para calcular mas exactamente el resultado de la integral utilice el método del trapecio que da como resultado el error de la integral numero 1 el siguiente valor:
 
-![image](https://github.com/Diego-hub-it/DepositorioEjemplo/assets/116037421/e7de9db6-c21a-4ea6-951c-9054af9a70aa)
+![image](https://github.com/Diego-hub-it/DepositorioEjemplo/assets/116037421/66121f35-eb29-4401-aa54-66da13fe7ee2)
