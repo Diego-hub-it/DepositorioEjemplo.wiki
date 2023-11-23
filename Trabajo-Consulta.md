@@ -34,7 +34,7 @@ La función integración tomara cuatro parámetros:
 * b: El límite superior del intervalo de integración.
 * n: El número de subdivisiones a utilizar en el método de Simpson. Debe ser un número par para este método.
 
-![image](https://github.com/Diego-hub-it/DepositorioEjemplo/assets/116037421/23715775-cbde-4062-9531-251651cafa5a)
+![image](https://github.com/Diego-hub-it/DepositorioEjemplo/assets/116037421/861553ae-d033-43e4-ab0d-cfa815a679fa)
 
 2. Aproxima el valor de las siguientes integrales definidas usando la función
 integración creada en el paso 1.
